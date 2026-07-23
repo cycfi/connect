@@ -1,3 +1,39 @@
 [submodule "pcb_common"]
 	path = pcb_common
 	url = ../pcb_common.git
+[submodule "5way_cv_switch"]
+	path = 5way_cv_switch
+	url = ../5way_cv_switch.git
+[submodule "audio_buffer"]
+	path = audio_buffer
+	url = ../audio_buffer.git
+[submodule "audio_pot_big"]
+	path = audio_pot_big
+	url = ../audio_pot_big.git
+[submodule "concentric_pot"]
+	path = concentric_pot
+	url = ../concentric_pot.git
+[submodule "cv_buffer"]
+	path = cv_buffer
+	url = ../cv_buffer.git
+[submodule "cv_pot_big"]
+	path = cv_pot_big
+	url = ../cv_pot_big.git
+[submodule "cv_pot_small"]
+	path = cv_pot_small
+	url = ../cv_pot_small.git
+[submodule "cv_slider"]
+	path = cv_slider
+	url = ../cv_slider.git
+[submodule "e_whammy"]
+	path = e_whammy
+	url = ../e_whammy.git
+[submodule "mom_2way"]
+	path = mom_2way
+	url = ../mom_2way.git
+[submodule "single_pot"]
+	path = single_pot
+	url = ../single_pot.git
+[submodule "touch_pad"]
+	path = touch_pad
+	url = ../touch_pad.git
